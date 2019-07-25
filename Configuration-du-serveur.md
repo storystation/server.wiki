@@ -71,4 +71,5 @@ print("Content-Type: text/html")
 print("\n<b>Hello python</b>")
 
 ```
-En cours de création ...
+**Données les droits 755 au fichier index.py :**
+* sudo chmod 755 index.py
