@@ -53,6 +53,7 @@ _Script en cours de création pour une automatisation._
 * sudo service apache2 restart
 
 **Vérification si le serveur exécute les scripts Python**
+
 Créer un fichier index.py à la racine (/var/www/html)
 
 Insérer le code suivant : 
