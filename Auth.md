@@ -38,6 +38,19 @@
 
 ### Response
 
-200, 400:
+200:
 
-`empty`
+```json
+{
+    "token": "string",
+    "expires": "int"
+}
+```
+
+400:
+
+```json
+{
+    "error": "string"
+}
+```
