@@ -14,7 +14,7 @@ _Script en cours de création pour une automatisation._
 **Fichier à modifier :**
 sudo nano /etc/apache2/sites-enabled/000-default.conf
 
-``<VirtualHost *:80>`
+`<VirtualHost *:80>`
         `<Directory /var/www/html>`
             `Options +ExecCGI`
             `DirectoryIndex index.py`
@@ -52,7 +52,9 @@ sudo nano /etc/apache2/sites-enabled/000-default.conf
         `#Include conf-available/serve-cgi-bin.conf`
 
 `</VirtualHost>`
-`# vim: syntax=apache ts=4 sw=4 sts=4 sr noet``
+
+`# vim: syntax=apache ts=4 sw=4 sts=4 sr noet`
+
 
 **Enregistrez et quittez le fichier. Pour appliquer ces modifications, redémarrez Apache.**
 * sudo service apache2 restart
