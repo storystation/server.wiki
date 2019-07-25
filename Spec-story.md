@@ -46,7 +46,8 @@ Site > Serveur
                   module_active: boolean,
                   module_duration_max: integer (seconds),
                   module_duration_user: integer (seconds),
-                  module_success: boolean
+                  module_success: boolean,
+                  module_success_condition : string
                 },
                 { ... }
               ],
@@ -59,3 +60,13 @@ Site > Serveur
 }
 ```
 
+### Modules
+
+```
+{
+   module: {
+      id: object id,
+      
+   }
+}
+```
