@@ -8,8 +8,8 @@ _Script en cours de création pour une automatisation._
 * apt install python3-pip
 
 **Commande à executer :**
-* sudo a2dismod mpm_event _désactivons les processus multithreading._
-* sudo a2enmod mpm_prefork cgi _permission explicite d’exécuter des scripts_
+* sudo a2dismod mpm_event > _désactivons les processus multithreading._
+* sudo a2enmod mpm_prefork cgi > _permission explicite d’exécuter des scripts_
 
 **Fichier à modifier :**
 * sudo nano /etc/apache2/sites-enabled/000-default.conf
