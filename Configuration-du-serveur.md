@@ -21,8 +21,6 @@ sudo nano /etc/apache2/sites-enabled/000-default.conf
             `AllowOverride All`
         `</Directory>`
         `AddHandler cgi-script .py`
-
-
         `# The ServerName directive sets the request scheme, hostname and port that`
         `# the server uses to identify itself. This is used when creating`
         `# redirection URLs. In the context of virtual hosts, the ServerName`
@@ -52,7 +50,6 @@ sudo nano /etc/apache2/sites-enabled/000-default.conf
         `#Include conf-available/serve-cgi-bin.conf`
 
 `</VirtualHost>`
-
 `# vim: syntax=apache ts=4 sw=4 sts=4 sr noet`
 
 
