@@ -53,6 +53,7 @@ sudo nano /etc/apache2/sites-enabled/000-default.conf
 
 </VirtualHost>
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet`
+
 **Enregistrez et quittez le fichier. Pour appliquer ces modifications, redémarrez Apache.**
 * sudo service apache2 restart
 
