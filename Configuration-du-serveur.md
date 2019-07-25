@@ -6,10 +6,14 @@ _Script en cours de création pour une automatisation._
 * apt install apache2
 * apt install python
 * apt install python3-pip
+* apt install libapache2-mod-python
 
 **Commande à executer :**
 * sudo a2dismod mpm_event > _désactivons les processus multithreading._
 * sudo a2enmod mpm_prefork cgi > _permission explicite d’exécuter des scripts_
+* sudo a2enmod alias
+* sudo a2enmod cgi
+
 
 **Fichier à modifier :**
 * sudo nano /etc/apache2/sites-enabled/000-default.conf
