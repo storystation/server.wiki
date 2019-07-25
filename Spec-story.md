@@ -46,7 +46,7 @@ Site > Serveur
                   module_active: boolean,
                   module_duration_max: integer (seconds),
                   module_duration_user: integer (seconds),
-                  module1_success: boolean
+                  module_success: boolean
                 },
                 { ... }
               ],
