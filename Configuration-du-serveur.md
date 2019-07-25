@@ -73,3 +73,5 @@ print("\n<b>Hello python</b>")
 ```
 **Données les droits 755 au fichier index.py :**
 * sudo chmod 755 index.py
+
+Vous pouvez aller sur l'adresse IP de votre serveur et vérifier !
