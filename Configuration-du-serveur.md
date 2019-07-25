@@ -56,12 +56,14 @@ _Script en cours de création pour une automatisation._
 Créer un fichier index.py à la racine (/var/www/html)
 
 Insérer le code suivant : 
+```python
+#!/usr/bin/env python
+import cgi
+import cgitb
+cgitb.enable()
 
-`#!/usr/bin/env python`
-`import cgi;`
-`import cgitb;cgitb.enable()`
-`print "Content-Type: text/html"`
-`print "" #use this double quote print statement to add a blank line in the script`
-`print "<b>Hello python</b>"`
+print("Content-Type: text/html")
+print("\n<b>Hello python</b>")
 
+```
 En cours de création ...
