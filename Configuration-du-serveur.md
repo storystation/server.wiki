@@ -14,7 +14,6 @@ _Script en cours de création pour une automatisation._
 **Fichier à modifier :**
 * sudo nano /etc/apache2/sites-enabled/000-default.conf
 
-<VirtualHost *:80>
         <Directory /var/www/html>
             Options +ExecCGI
             DirectoryIndex index.py
@@ -49,7 +48,6 @@ _Script en cours de création pour une automatisation._
         # following line enables the CGI configuration for this host only
         # after it has been globally disabled with "a2disconf".
         #Include conf-available/serve-cgi-bin.conf
-</VirtualHost>
 
 **Enregistrez et quittez le fichier. Pour appliquer ces modifications, redémarrez Apache.**
 * sudo service apache2 restart
