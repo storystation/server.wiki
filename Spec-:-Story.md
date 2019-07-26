@@ -1,7 +1,7 @@
 # Base de données : Stories
 
 ## Généralités
-```json
+```
 {
     "id": objectId,
     "user_id": objectId,
