@@ -38,7 +38,7 @@
 
 ### Response
 
-200:
+201:
 
 ```json
 {
@@ -54,3 +54,6 @@
     "error": "string"
 }
 ```
+
+## Méthode d'authentification
+
