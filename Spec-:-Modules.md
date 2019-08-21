@@ -4,13 +4,14 @@
 ```
 {
     "id": objectId,
+    "position": int
     "name": string,
     "components": array,
     "time_max": int,
     "win_condition": array,
     "response": {
-        True: string,
-        False: string
+        "success": string,
+        "fail": string
     },
     "description": string,
     "type": string
@@ -36,15 +37,14 @@
             "magenta",
             "yellow",
             "cyan",
-            "white",
-            "black"
+            "white"
         ],
     "response": {
         True: "Tu appuyes sur les boutons. Une fraction de seconde après, tu entends la porte se dévérouiller. Parfait, tu vas pouvoir continuer!",
         False: "Tu appuyes sur les boutons, et attends quelques seconde. Rien ne se passe. Malheureusment, l'écran s'est éteint, et tu ne peux malheureusement pas essayer un autre code. Tu fais demi-tour, en espérant trouver une autre piste..."
     },
     "description": "Tu arrives dans un pièce vide. Vide ? Non ! Sur le mur opposé, une porte, apparemment fermée. Lorsque tu t'en approche, une petit écran s'allume. Rien de particulier, si ce n'ai qu'il est coloré. Peut-être qu'en retrouvant cette couleur à l'aide de ton boitier, ça ouvrira la porte?",
-    "type": "raspberry"
+    "type": "colors"
 }
 ```
 
