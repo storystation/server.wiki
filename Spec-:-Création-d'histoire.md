@@ -8,13 +8,14 @@
     "character_name": string,
     "stage: int",
     "modules": [
+        "module_order": int,
         "module_position": int,
         "module_id": string,
         "module_name": string,
         "module_description": string,
         "module_response": {
-            True: string,
-            False: string
+            "success": string,
+            "fail": string
         },
         "module_components": [string],
         "module_type": string
