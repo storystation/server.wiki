@@ -1,28 +1,4 @@
-## DTO logon
-
-### Input
-
-```json
-{
-    "login": "string",
-    "password": "string"
-}
-```
-
-### Responses
-
-200:
-
-```json
-{
-    "token": "string",
-    "expires": "int"
-}
-```
-
-400, 403:
-
-`empty`
+## Doc API
 
 ## DTO register
 
@@ -42,8 +18,11 @@
 
 ```json
 {
-    "token": "string",
-    "expires": "int"
+    "created_at": IsoDate,
+    "email": string,
+    "id": "5d5d5a0df4e0d79e0485bb58",
+    "tokens": [ string ],
+    "username": string
 }
 ```
 
@@ -51,9 +30,35 @@
 
 ```json
 {
-    "error": "string"
+    "error": string,
+    "message": string
 }
 ```
+
+### /auth/logon
+
+Input: 
+
+```json
+{
+    "login": "string",
+    "password": "string"
+}
+```
+
+Response:
+
+200:
+
+```json
+{
+    "token": string
+}
+```
+
+400, 403:
+
+`empty`
 
 ## Méthode d'authentification
 
