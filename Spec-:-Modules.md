@@ -47,3 +47,11 @@
     "type": "raspberry"
 }
 ```
+
+## Réponse de la board
+```
+{
+  "module_id": ObjectId(),
+  "result": string ("OK" || "KO")
+}
+```
