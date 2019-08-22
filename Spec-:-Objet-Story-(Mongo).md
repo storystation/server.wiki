@@ -51,7 +51,7 @@
                 "Fail": "Tu appuyes sur les boutons, et attends quelques seconde. Rien ne se passe. Malheureusment, l'écran s'est éteint, et tu ne peux malheureusement pas essayer un autre code. Tu fais demi-tour, en espérant trouver une autre piste..."
             },
             "description": "Tu arrives dans un pièce vide. Vide ? Non ! Sur le mur opposé, une porte, apparemment fermée. Lorsque tu t'en approche, une petit écran s'allume. Rien de particulier, si ce n'ai qu'il est coloré. Peut-être qu'en retrouvant cette couleur à l'aide de ton boitier, ça ouvrira la porte?",
-            "type": "colors"
+            "_type": "colors"
         }
     ],
     "components": [
