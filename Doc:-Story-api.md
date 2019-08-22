@@ -48,8 +48,7 @@ Site > Serveur
                   module_duration_user: integer (seconds),
                   module_success: boolean,
                   module_success_condition : string
-                },
-                { ... }
+                }
               ],
       introduction: string,
       companion_name: string,
@@ -67,6 +66,42 @@ Site > Serveur
    module: {
       id: object id,
       
+   }
+}
+```
+
+## Routes
+
+### POST /story
+
+Request body: 
+
+```json
+{
+   story: {
+      id: "",
+      user_id: 0,
+      character_name: "",
+      module: [
+          { 
+               "_id": "",
+               "position": 0
+               "name": "",
+               "components": "",
+               "time_max": 0,
+               "win_condition": "",
+               "response": {
+                   "success": "",
+                   "fail": ""
+               },
+               "description": "",
+               "type": ""
+          }
+      ],
+      introduction: "",
+      companion_name: "",
+      ending: "",
+      rating: ""
    }
 }
 ```
