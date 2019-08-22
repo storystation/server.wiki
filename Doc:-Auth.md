@@ -107,3 +107,27 @@ Returns the user document related to the token in Authorization header
 }
 ```
 
+**401**:
+
+```json
+unauthenticated
+``` 
+
+## GET /auth/logout
+
+Logs the user out by wiping its token away from the DB
+
+```json
+{
+    "username" : "",
+    "email": "",
+    "id": "",
+    "created_at": "YYYY-MM-DDTHH:MM:SS.mmmmmmZ"
+}
+```
+
+**401**:
+
+```json
+unauthenticated
+``` 
