@@ -46,7 +46,7 @@
             ],
             "time_max": 100,
             "win_condition": "cyan",
-            "module_response": {
+            "response": {
                 "Success": "Tu appuyes sur les boutons. Une fraction de seconde après, tu entends la porte se dévérouiller. Parfait, tu vas pouvoir continuer!",
                 "Fail": "Tu appuyes sur les boutons, et attends quelques seconde. Rien ne se passe. Malheureusment, l'écran s'est éteint, et tu ne peux malheureusement pas essayer un autre code. Tu fais demi-tour, en espérant trouver une autre piste..."
             },
