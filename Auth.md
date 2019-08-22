@@ -1,8 +1,8 @@
 ## Doc API
 
-## DTO register
+### POST /auth/register
 
-### Input
+Input: 
 
 ```json
 {
@@ -12,17 +12,17 @@
 }
 ```
 
-### Response
+Response: 
 
 201:
 
 ```json
 {
-    "created_at": IsoDate,
-    "email": string,
+    "created_at": "IsoDate",
+    "email": "string",
     "id": "5d5d5a0df4e0d79e0485bb58",
-    "tokens": [ string ],
-    "username": string
+    "tokens": [ "string" ],
+    "username": "string"
 }
 ```
 
@@ -30,12 +30,12 @@
 
 ```json
 {
-    "error": string,
-    "message": string
+    "error": "string",
+    "message": "string"
 }
 ```
 
-### /auth/logon
+### POST /auth/logon
 
 Input: 
 
@@ -52,7 +52,7 @@ Response:
 
 ```json
 {
-    "token": string
+    "token": "string"
 }
 ```
 
