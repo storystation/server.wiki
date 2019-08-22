@@ -20,7 +20,7 @@
                 "fail": string
             },
             "description": string,
-            "type": string
+            "_type": string
         }
     ],
     "components": array,
