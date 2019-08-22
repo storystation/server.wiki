@@ -33,9 +33,6 @@ Request body:
 
 Response:
 
-201:
-
-`new objet id`
-
+- 201: `new objet id`
 - 400: Bad request
 - 401: Unauthorized
