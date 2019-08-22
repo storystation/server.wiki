@@ -126,6 +126,10 @@ Logs the user out by wiping its token away from the DB
 }
 ```
 
+*Response*:
+
+204: No content
+
 **401**:
 
 ```json
