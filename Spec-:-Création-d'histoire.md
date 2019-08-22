@@ -8,17 +8,20 @@
     "character_name": string,
     "stage: int",
     "modules": [
-        "module_order": int,
-        "module_position": int,
-        "module_id": string,
-        "module_name": string,
-        "module_description": string,
-        "module_response": {
-            "success": string,
-            "fail": string
-        },
-        "module_components": [string],
-        "module_type": string
+        {
+            "_id": objectId,
+            "position": int
+            "name": string,
+            "components": array,
+            "time_max": int,
+            "win_condition": array,
+            "response": {
+                "success": string,
+                "fail": string
+            },
+            "description": string,
+            "type": string
+        }
     ],
     "components": array,
     "companion_name": string,
