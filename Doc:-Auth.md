@@ -117,15 +117,6 @@ unauthenticated
 
 Logs the user out by wiping its token away from the DB
 
-```json
-{
-    "username" : "",
-    "email": "",
-    "id": "",
-    "created_at": "YYYY-MM-DDTHH:MM:SS.mmmmmmZ"
-}
-```
-
 *Response*:
 
 204: No content
