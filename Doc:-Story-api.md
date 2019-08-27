@@ -15,6 +15,10 @@ Request body:
             "components": "",
             "time_max": 0,
             "win_condition": "",
+            "answers": {
+                "text": "",
+                "destination": 0
+            }
             "response": {
                 "success": "",
                 "fail": ""
