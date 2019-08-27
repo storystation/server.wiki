@@ -85,7 +85,7 @@ Envoie un message de début de module, avec le module dans le message
     "message": {
         "position": 0,
         "time_max": 10,
-        "win_condition": ["cyan", "5cm", "10cm"],
+        "win_condition": "cyan",
         "type": "colors"
     }
 }
