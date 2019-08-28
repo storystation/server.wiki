@@ -1,3 +1,4 @@
+```json
 {
     "user_id": 0,
     "character_name": "Toto",
@@ -114,3 +115,4 @@
     "life": 0,
     "stage": 1
 }
+```
