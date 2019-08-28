@@ -16,8 +16,13 @@ Demande l'initialisation du module dont le numéro est en message
 ```json
 {
     "type": "init_module",
-    "sender": "site",
-    "message": 5
+    "target": "board",
+    "message": {
+        "position": 0,
+        "time_max": 10,
+        "win_condition": "cyan",
+        "type": "colors"
+    }
 }
 ```
 
