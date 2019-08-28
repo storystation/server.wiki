@@ -2,6 +2,8 @@
 
 Request body: 
 
+> Ce qu'on récupère aussi côté application
+
 ```json
 {
     "_id": "",
