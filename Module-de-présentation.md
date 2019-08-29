@@ -34,10 +34,12 @@
             "position": 2,
             "name": "colors_fate",
             "time_max": 10,
-            "win_condition": ["cyan"],
+            "win_condition": [
+                "cyan"
+            ],
             "response": {
                 "success": "5",
-                "fail": "6"
+                "fail": "Suite à son erreur, l'ascenseur explose et emporte %character_name% dans la tombe."
             },
             "description": "Rien ne se passe. Est-ce que son téléphone a été traffiqué ? Le logo Samsung apparaît, son téléphone n'a plus de batterie... Si seulement %character_companion% était à ses côtés. Sur sa gauche, %character_name% aperçoit un ascenseur. En arrivant devant, il appuie sur le bouton, les portes s'ouvrent. Après s'être engrouffré à l'intérieur, au lieu des boutons habituels, %character_name% se retrouve fâce à des boutons de couleur. Il a 10 secondes pour trouver les 2 couleurs primaires qui composent la couleur de la diode.",
             "type": "colors"
@@ -102,13 +104,40 @@
             "position": 4,
             "name": "distance_fate",
             "time_max": 5,
-            "win_condition": ["5", "10"],
+            "win_condition": [
+                "5",
+                "10"
+            ],
             "response": {
-                "success": "Après cet enfer, il se relève et se retrouve face à %character_companion%, en sueur. Il comprend que son ami de toujours vient de subir les même épreuves que lui et a survécu.",
-                "fail": "%character_name% a fait un mauvais mouvement, sa tête se retrouve à 5 mètres du reste de son corps."
+                "success": "7",
+                "fail": "8"
             },
             "description": "Au bout du couloir, il pénètre dans une nouvelle pièce, un mécanisme se déclenche. Il a à peine le temps de se jeter au sol, qu'une lame lui frôle la nuque. %character_name% sent son rythme cardiaque s'accélèrer. En soulevant légèrement la tête, il s'aperçoit que 5 lames balaient la pièce, il va être obligé de ramper. Approche ta main à une distance comprise entre 5 et 10 cm pendant 5 secondes pour pouvoir t'échapper.",
             "type": "distance"
+        },
+        {
+            "position": 7,
+            "name": "distance_fate_success",
+            "time_max": 5,
+            "win_condition": [],
+            "response": {
+                "success": "",
+                "fail": ""
+            },
+            "description": "Après cet enfer, il se relève et se retrouve face à %character_companion%, en sueur. Il comprend que son ami de toujours vient de subir les même épreuves que lui et a survécu.",
+            "type": ""
+        },
+        {
+            "position": 8,
+            "name": "distance_fate_success",
+            "time_max": 5,
+            "win_condition": [],
+            "response": {
+                "success": "",
+                "fail": ""
+            },
+            "description": "%character_name% a fait un mauvais mouvement, sa tête se retrouve à 5 mètres du reste de son corps.",
+            "type": ""
         }
     ],
     "companion_name": "Toutou",
